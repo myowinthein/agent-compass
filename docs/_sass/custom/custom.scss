@@ -232,8 +232,13 @@ a:not([class]) {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  column-gap: $sp-4;
-  row-gap: $sp-2;
+  gap: $sp-2 $sp-6;
+
+  .footer-link-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $sp-2 $sp-4;
+  }
 
   a {
     white-space: nowrap;
