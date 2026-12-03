@@ -10,7 +10,7 @@ const root = resolve(process.env.COMPASS_DOCS_SITE || resolve(dirname(fileURLToP
 const mime = { html:'text/html',css:'text/css',js:'text/javascript',json:'application/json',svg:'image/svg+xml',jpg:'image/jpeg' };
 const server=createServer(async(request,response)=>{
  try {
-  let pathname=decodeURIComponent(new URL(request.url,'http://localhost').pathname).replace(/^\/agent-compass\//,'/');
+  let pathname=decodeURIComponent(new URL(request.url,'http://localhost').pathname);
   if(pathname.endsWith('/'))pathname+='index.html';
   const path=resolve(root,`.${pathname}`);
   if(!path.startsWith(root+sep))throw new Error('Outside site');
@@ -20,7 +20,7 @@ const server=createServer(async(request,response)=>{
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin=`http://127.0.0.1:${server.address().port}`;
-const pageUrl=path=>`${origin}/agent-compass/${path}`;
+const pageUrl=path=>`${origin}/${path}`;
 const background=expected=>page=>page.waitForFunction(expected=>{
  if(!document.body)return false;
  const color=getComputedStyle(document.body).backgroundColor;
@@ -112,7 +112,7 @@ try {
    context.on('request',r=>requests.push(r.url()));
    page.on('pageerror',e=>errors.push(e.message));
    await page.addInitScript(()=>{window.shifts=[];new PerformanceObserver(list=>window.shifts.push(...list.getEntries().filter(e=>!e.hadRecentInput).map(e=>e.value))).observe({type:'layout-shift',buffered:true});});
-   await page.goto(`${origin}/agent-compass/docs/commands/country-finder/detailed.html`);
+   await page.goto(`${origin}/docs/commands/country-finder/detailed.html`);
    await page.waitForTimeout(300);
    assert(!requests.some(url=>url.includes('search-data.json')),'Search downloaded before interaction');
    assert(!requests.some(url=>url.includes('mermaid')),'Browser downloaded Mermaid');
@@ -444,7 +444,7 @@ try {
   await setup.focus();await page.keyboard.press('Enter');await page.waitForURL(pageUrl('docs/setup/'));
   if(width<800)await page.locator('#menu-button').click();
   const current=page.locator('#site-nav').getByRole('link',{name:'Setup',exact:true});
-  assert.equal(await current.getAttribute('href'),'/agent-compass/docs/setup/');
+  assert.equal(await current.getAttribute('href'),'/docs/setup/');
   assert.equal(await current.getAttribute('aria-expanded'),'true');
   await current.focus();await page.keyboard.press('ArrowLeft');assert.equal(await current.getAttribute('aria-expanded'),'false');
   await page.goto(pageUrl('docs/commands/country-finder/detailed.html'));
@@ -502,7 +502,7 @@ try {
   const full=page.locator('.diagram-viewer__image');const canvas=page.locator('.diagram-viewer__canvas');const back=page.getByRole('link',{name:'Back to guide',exact:true});
   assert.equal(await full.getAttribute('src'),source);assert((await full.boundingBox()).width>=authoredWidth-1,'Viewer shrinks labels to fit the phone');
   await background(scheme)(page);
-  assert.equal(await back.getAttribute('href'),`/agent-compass/docs/commands/country-finder/detailed.html#${anchor}`);
+  assert.equal(await back.getAttribute('href'),`/docs/commands/country-finder/detailed.html#${anchor}`);
   const placement=await full.evaluate(el=>{const box=el.getBoundingClientRect(),canvas=el.parentElement,padding=parseFloat(getComputedStyle(canvas).paddingLeft);return {left:box.left,right:box.right,available:canvas.clientWidth,width:box.width,padding};});
   if(placement.width<=placement.available-2*placement.padding)assert(Math.abs(placement.left-(placement.available-placement.width)/2)<1,'Fitting diagram is not horizontally centered');
   else assert(Math.abs(placement.left-placement.padding)<1,'Wide diagram clips its left edge');
@@ -553,7 +553,7 @@ try {
    window.scrollRequests=[];
    window.scrollTo=(...args)=>{window.scrollRequests.push(args);scroll(...args);};
   });
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder/detailed.html`);
+  await page.goto(`${origin}/docs/commands/country-finder/detailed.html`);
   const button=page.getByRole('button',{name:'Back to top',exact:true,includeHidden:true});
   assert.equal(await button.count(),1);
   assert.equal(await page.locator('a#back-to-top').count(),0,'Old footer link remains');
@@ -602,7 +602,7 @@ try {
   const context=await createContext();const page=await context.newPage();
   await page.addInitScript(()=>{window.diagramShift=0;new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.diagramShift+=e.value;}).observe({type:'layout-shift',buffered:true});});
   await page.route('**/assets/diagrams/*.svg',async route=>{await new Promise(resolve=>setTimeout(resolve,500));await route.continue();});
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder/detailed.html`);
+  await page.goto(`${origin}/docs/commands/country-finder/detailed.html`);
   assert(await page.evaluate(()=>window.diagramShift<0.01));
   console.log('PASS delayed diagram download: reserved space remains stable');await context.close();
  }
@@ -610,7 +610,7 @@ try {
  {
   const context=await createContext();const page=await context.newPage();let count=0;
   await context.route('**/search-data.json?v=*',async route=>{count++;await new Promise(resolve=>setTimeout(resolve,500));await route.continue();});
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder.html`);
+  await page.goto(`${origin}/docs/commands/country-finder.html`);
   await page.locator('#search-input').fill('country');
   await page.waitForFunction(()=>document.querySelectorAll('#search-results a').length>0);
   assert.equal(await page.locator('#search-input').inputValue(),'country');assert.equal(count,1);
@@ -736,7 +736,7 @@ try {
   if(fault==='storage-blocked')await page.addInitScript(()=>Object.defineProperty(window,'localStorage',{get(){throw new DOMException('Blocked','SecurityError');}}));
   if(fault.startsWith('saved-'))await page.addInitScript(mode=>localStorage.setItem('agent-compass-theme',mode),fault.slice(6));
   if(fault==='dark-css-failed')await page.route('**/just-the-docs-dark.css?v=*',route=>route.abort());
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder/detailed.html`);
+  await page.goto(`${origin}/docs/commands/country-finder/detailed.html`);
   if(fault==='no-js')assert.equal(await page.locator('#back-to-top').isVisible(),false,'Nonfunctional arrow appears without JavaScript');
   const expected=['no-js','saved-light','dark-css-failed'].includes(fault)?'light':'dark';
   await page.waitForFunction(expected=>{
@@ -749,7 +749,7 @@ try {
  const shortcut = (await readFile(resolve(root, 'assets/js/just-the-docs.js'), 'utf8')).match(/add event listener on ctrl[^]*?e\.key === '([^']+)'/);
  if (shortcut) {
   const context=await createContext();const page=await context.newPage();
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder.html`);
+  await page.goto(`${origin}/docs/commands/country-finder.html`);
   await page.keyboard.press(`Control+${shortcut[1]}`);
   assert.equal(await page.evaluate(()=>document.activeElement.id),'search-input');
   await page.locator('#search-input').fill('country');
@@ -819,7 +819,7 @@ try {
   const context=await createContext({viewport:{width,height:900},colorScheme:scheme});
   await context.route('https://github.com/myowinthein/agent-compass/releases/tag/*', route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Release fixture</title>'}));
   const page=await context.newPage();
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder.html`);
+  await page.goto(`${origin}/docs/commands/country-finder.html`);
   const title=page.locator('.site-title');
   const version=page.locator('.header-controls .site-version');
   assert(await title.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Project title is truncated');
@@ -828,14 +828,14 @@ try {
   await title.evaluate(el=>el.style.removeProperty('font-family'));
   const label=(await version.textContent()).trim();
   const release=`https://github.com/myowinthein/agent-compass/releases/tag/${label}`;
-  assert.equal(await title.getAttribute('href'),'/agent-compass/');
+  assert.equal(await title.getAttribute('href'),'/');
   assert.equal(await version.getAttribute('href'),release);
   assert.equal(await version.getAttribute('target'),null);
   assert(await version.evaluate(a=>getComputedStyle(a,'::after').maskImage.includes('external-link.svg')));
   const box=await title.boundingBox();
   await page.mouse.click(box.x+box.width-3,box.y+box.height-3);
-  await page.waitForURL(`${origin}/agent-compass/`);
-  await page.goto(`${origin}/agent-compass/docs/commands/country-finder.html`);
+  await page.waitForURL(`${origin}/`);
+  await page.goto(`${origin}/docs/commands/country-finder.html`);
   if(width<800)await page.locator('#menu-button').click();
   const chooser=page.getByRole('combobox',{name:'Theme',exact:true});
   const chooserBox=await chooser.boundingBox();

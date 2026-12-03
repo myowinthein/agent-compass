@@ -554,7 +554,7 @@ a:not([class]) {
 
 // The README uses absolute documentation URLs so it also works on GitHub.
 // Keep those internal, and let Just the Docs supply its existing sidebar icon.
-$compass-docs-url: "https://myowinthein.github.io/agent-compass";
+$compass-docs-url: "https://agent-compass.myowin.dev";
 
 a:is([href^="https://"], [href^="http://"]):not(
   .external,

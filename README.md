@@ -16,7 +16,7 @@ Agent Compass is a career research plugin for IT and tech job seekers using Clau
 
 It helps you focus your job search by researching countries for remote work or employer-sponsored relocation, finding relevant job portals and estimating local salary targets. When a role looks promising, it compares the job description with your profile to help you decide whether to apply.
 
-[Documentation site](https://myowinthein.github.io/agent-compass/)
+[Documentation site](https://agent-compass.myowin.dev/)
 
 ## Why I built this
 
@@ -26,7 +26,7 @@ I kept refining prompts to get better answers. I also had to save those prompts 
 
 That’s why I built Agent Compass. I wanted to turn those prompts into workflows I could use throughout my job search and share with others starting a similar journey.
 
-You can install Agent Compass in Claude or Codex by following the [setup guide](https://myowinthein.github.io/agent-compass/docs/setup/).
+You can install Agent Compass in Claude or Codex by following the [setup guide](https://agent-compass.myowin.dev/docs/setup/).
 
 <span id="how-i-use-it"></span>
 
@@ -34,7 +34,7 @@ You can install Agent Compass in Claude or Codex by following the [setup guide](
 
 ### Country Finder
 
-When I’m deciding where to focus my job search, I use Country Finder to [find countries that suit my profile](https://myowinthein.github.io/agent-compass/docs/commands/country-finder.html) for remote work or employer-sponsored relocation.
+When I’m deciding where to focus my job search, I use Country Finder to [find countries that suit my profile](https://agent-compass.myowin.dev/docs/commands/country-finder.html) for remote work or employer-sponsored relocation.
 
 ```text
 Codex → $country-finder    Claude → /country-finder
@@ -44,7 +44,7 @@ It researches remote work and employer-sponsored relocation separately, then aud
 
 ### Portal Finder
 
-Once I have a country in mind, I use Portal Finder to [find verified job portals](https://myowinthein.github.io/agent-compass/docs/commands/portal-finder.html) for IT and tech roles.
+Once I have a country in mind, I use Portal Finder to [find verified job portals](https://agent-compass.myowin.dev/docs/commands/portal-finder.html) for IT and tech roles.
 
 ```text
 Codex → $portal-finder    Claude → /portal-finder
@@ -54,7 +54,7 @@ It checks current IT coverage on portals’ own sites and groups verified links 
 
 ### Salary Calculator
 
-Before discussing salary expectations, I use Salary Calculator to [estimate local salary targets](https://myowinthein.github.io/agent-compass/docs/commands/salary-calculator.html) for my role and experience.
+Before discussing salary expectations, I use Salary Calculator to [estimate local salary targets](https://agent-compass.myowin.dev/docs/commands/salary-calculator.html) for my role and experience.
 
 ```text
 Codex → $salary-calculator    Claude → /salary-calculator
@@ -64,7 +64,7 @@ It researches two employer tiers and audits annual and monthly local-employee ba
 
 ### Job Screener
 
-When I find an interesting job, I use Job Screener to [compare its requirements with my profile](https://myowinthein.github.io/agent-compass/docs/commands/job-screener.html) before spending time on an application.
+When I find an interesting job, I use Job Screener to [compare its requirements with my profile](https://agent-compass.myowin.dev/docs/commands/job-screener.html) before spending time on an application.
 
 ```text
 Codex → $job-screener    Claude → /job-screener
@@ -72,7 +72,7 @@ Codex → $job-screener    Claude → /job-screener
 
 In a dedicated chat, I confirm my profile and paste jobs one at a time. Each report explains Apply, Maybe or Skip through relevant strengths, gaps and confirmed blockers. Unknowns stay unknown. I can request application drafts; nothing is submitted automatically.
 
-See [Examples](https://myowinthein.github.io/agent-compass/docs/examples/) for optional guides to my Obsidian setup and daily job search routine.
+See [Examples](https://agent-compass.myowin.dev/docs/examples/) for optional guides to my Obsidian setup and daily job search routine.
 
 <span id="help-me-improve-it"></span>
 

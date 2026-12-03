@@ -8,11 +8,11 @@ for (const platform of ['claude', 'codex']) {
   for (const method of ['desktop', 'terminal']) {
     test(`${platform} ${method} legacy URL redirects to its tab and preserves section links`, () => {
       const html = readFileSync(path.join(__dirname, `../_site/docs/setup/${platform}/${method}.html`), 'utf8');
-      const target = `/agent-compass/docs/setup/${platform}.html#${method}`;
+      const target = `/docs/setup/${platform}.html#${method}`;
       assert.ok(html.includes(`<meta http-equiv="refresh" content="0; url=${target}">`));
       assert.match(html, /<noscript>\s*<meta http-equiv="refresh"[^>]*>\s*<\/noscript>/);
       assert.ok(html.includes(`<a href="${target}">`));
-      assert.ok(html.includes(`<link rel="canonical" href="https://myowinthein.github.io/agent-compass/docs/setup/${platform}.html">`));
+      assert.ok(html.includes(`<link rel="canonical" href="https://agent-compass.myowin.dev/docs/setup/${platform}.html">`));
       assert.doesNotMatch(html, /<h2[^>]*id="(?:install|update|uninstall)"/);
 
       const script = html.match(/<script>([\s\S]*?)<\/script>/);
@@ -23,7 +23,7 @@ for (const platform of ['claude', 'codex']) {
           URL,
           window: {
             location: {
-              href: `http://localhost:4000/agent-compass/docs/setup/${platform}/${method}.html${hash}`,
+              href: `http://localhost:4000/docs/setup/${platform}/${method}.html${hash}`,
               hash,
               replace(url) { destination = url; }
             }
@@ -43,8 +43,8 @@ test('Setup contents list current platform guides', () => {
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/);
   assert.ok(main);
   assert.deepEqual(
-    Array.from(main[1].matchAll(/href="(\/agent-compass\/docs\/setup\/[^"#]+)"/g), match => match[1]),
-    ['/agent-compass/docs/setup/claude.html', '/agent-compass/docs/setup/codex.html']
+    Array.from(main[1].matchAll(/href="(\/docs\/setup\/[^"#]+)"/g), match => match[1]),
+    ['/docs/setup/claude.html', '/docs/setup/codex.html']
   );
 });
 

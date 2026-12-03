@@ -4,7 +4,7 @@ require_relative "guide_pairs"
 
 root = Pathname(__dir__).parent.parent.realpath
 config = YAML.safe_load_file(root.join("docs/_config.yml"))
-repository = config.fetch("baseurl").delete_prefix("/")
+repository = config.fetch("repository").split("/").last
 expected_count = GuidePairs::EXPECTED_COUNTS.fetch(repository)
 source_url = "https://github.com/myowinthein/#{repository}/blob/main/"
 
