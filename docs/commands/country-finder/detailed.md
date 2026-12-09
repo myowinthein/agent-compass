@@ -8,6 +8,7 @@ permalink: /docs/commands/country-finder/detailed.html
 title_category: Details
 description: "Country Finder helps decide where to spend your application effort. It investigates cross-border Remote work and employer-sponsored relocation separately, then turns the evidence into priorities for your confirmed profile."
 source_files:
+  - prompts/shared/question-mechanism.md
   - skills/country-assessment-rules.md
   - skills/run-workspaces.md
   - prompts/shared/resume-extraction-prompt.md
@@ -65,7 +66,9 @@ flowchart TD
 
 Run country-finder in a chat for the person being assessed. The assistant uses an established identity or the name in your supplied resume; a separate label is needed only when identity is missing or unclear. In a chat with several people, identify whose search you want so their profiles stay separate.
 
-If a profile is missing, review the extracted resume and reply **yes** to save the version shown, or give corrections. A revised profile is shown before its save decision; approving an unchanged version does not trigger another full review. Relevant situational facts are confirmed separately rather than guessed from job titles or nationality.
+If a profile is missing, review the extracted resume and reply **yes** to save the version shown, or give corrections. A revised profile is shown before its save decision; approving an unchanged version does not trigger another full review.
+
+The assistant finishes saving your confirmed profile and acknowledges it before opening the criteria questions. Relevant situational facts are collected separately rather than guessed from job titles or nationality. Throughout the steps, each question or batch waits for your answers before the workflow continues; a save or completion message should not interrupt an unanswered question.
 
 A new chat starts a fresh search. In the same chat, a completed matching search offers View previous results or Start fresh; an unfinished search offers Resume or Start fresh. Earlier runs remain preserved, and another person's profile is not selected by recency.
 
@@ -106,3 +109,5 @@ For implementation details, read [workflows/country-finder.md](https://github.co
 The shared [assessment framework](https://github.com/myowinthein/agent-compass/blob/main/skills/country-assessment-rules.md) defines the evidence factors and verification distinctions.
 
 The [run-selection rules](https://github.com/myowinthein/agent-compass/blob/main/skills/run-workspaces.md) and [resume intake prompt](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/resume-extraction-prompt.md) define identity handling and profile confirmation.
+
+The shared [question mechanism](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/question-mechanism.md) defines question ordering and answer handling across all steps.

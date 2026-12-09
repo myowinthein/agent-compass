@@ -8,6 +8,7 @@ permalink: /docs/commands/portal-finder/detailed.html
 title_category: Details
 description: "Portal Finder gives you a verified starting list of places to search for tech jobs in one country. It examines the portals themselves and distinguishes useful current evidence from access problems or unsupported recommendations."
 source_files:
+  - prompts/shared/question-mechanism.md
   - workflows/portal-finder.md
   - prompts/portal-finder/step1-portal-research.md
   - skills/portal-results.md
@@ -45,6 +46,8 @@ This makes the workflow useful both after a broader country decision and for a q
 
 The assistant looks for the most recently saved report for the chosen country, including searches from earlier chats. If one exists, it shows when the report was saved, the date of its evidence and whether that evidence was live, supplied, mixed or unverified. Coverage limits remain visible. You can choose **View saved results** or **Run a fresh search**; a request that already makes that choice needs no repeated question.
 
+The assistant finishes showing the report context before opening the choice and waits for your answer before continuing. The same pause applies to country or research-access questions, without a later status or completion message interrupting them.
+
 Viewing shows the saved report unchanged and ends the command, including older group labels or warning notes. Its original date describes the earlier research; the portals have not been checked again. Older reports are available when you ask for them, while the normal choice stays focused on the latest saved report.
 
 Every completed fresh search creates a separate report in your home directory’s `Agent Compass/portal-finder/` folder. Earlier reports remain available, even when the new search has narrower coverage or relies on supplied evidence. A completed search that verifies no portals is saved with that limitation; an unanswered research or access question remains unfinished.
@@ -80,3 +83,5 @@ If saving fails, the completed result stays in chat with an explanation that it 
 ## Explore the source
 
 For implementation details, read [workflows/portal-finder.md](https://github.com/myowinthein/agent-compass/blob/main/workflows/portal-finder.md), [portal research rules](https://github.com/myowinthein/agent-compass/blob/main/prompts/portal-finder/step1-portal-research.md) and [saved-report storage](https://github.com/myowinthein/agent-compass/blob/main/skills/portal-results.md).
+
+The shared [question mechanism](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/question-mechanism.md) defines question ordering and answer handling across all steps.

@@ -36,7 +36,7 @@ Or leave out the country and answer when asked:
 Codex → $portal-finder    Claude → /portal-finder
 ```
 
-Use the prefix shown in [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). If you name several countries, the assistant asks you to pick one.
+Use the prefix shown in [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). If you name several countries, the assistant asks you to pick one. Country and saved-report questions wait for your answer before the command continues.
 
 ## Saved reports
 

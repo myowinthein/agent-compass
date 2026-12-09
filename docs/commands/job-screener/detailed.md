@@ -8,6 +8,7 @@ permalink: /docs/commands/job-screener/detailed.html
 title_category: Details
 description: "Job Screener compares one opportunity at a time with a confirmed candidate profile. It explains an Apply, Maybe or Skip decision through relevant experience, gaps and unknowns, and can help draft application answers."
 source_files:
+  - prompts/shared/question-mechanism.md
   - workflows/job-screener.md
 ---
 
@@ -38,7 +39,9 @@ flowchart TD
 
 ## Start the command
 
-Use a dedicated chat and run job-screener. If the selected person has no profile yet, provide a resume and confirm the extracted profile. Once setup is ready, paste one job description or application question at a time.
+Use a dedicated chat and run job-screener. If the selected person has no profile yet, provide a resume and confirm the extracted profile.
+
+The assistant finishes saving a newly confirmed profile and acknowledges the save before requesting your next input. Once setup is ready, paste one job description or application question at a time. If screening or drafting needs a clarification, the assistant waits for your answer; a save or completion message should not interrupt the question.
 
 A new chat or a different person gets a separate run. A replacement resume or a different profile version starts a fresh run while preserving the earlier profile. Ordinary follow-up questions about a job stay in the selected run instead of restarting intake.
 
@@ -69,3 +72,5 @@ Re-invoking the command offers Continue screening or Start fresh for a ready pro
 ## Explore the source
 
 For implementation details, read [workflows/job-screener.md](https://github.com/myowinthein/agent-compass/blob/main/workflows/job-screener.md).
+
+The shared [question mechanism](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/question-mechanism.md) defines question ordering and answer handling across all steps.

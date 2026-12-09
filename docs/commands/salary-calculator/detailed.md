@@ -8,6 +8,7 @@ permalink: /docs/commands/salary-calculator/detailed.html
 title_category: Details
 description: "Salary Calculator builds an evidence-based salary framework for your role in selected countries. It separates two local-employer segments, estimates only supported adjustments and audits the resulting targets before presenting the final comparison."
 source_files:
+  - prompts/shared/question-mechanism.md
   - workflows/salary-calculator.md
 ---
 
@@ -54,7 +55,9 @@ flowchart TD
 
 ## Start the command
 
-Run salary-calculator for the selected person. If no confirmed resume profile is available, provide a resume and confirm the extracted profile. Situational facts such as current location, citizenship, working languages and work rights are reused when already confirmed, including applicable answers from Country Finder. Only missing material context needs clarification.
+Run salary-calculator for the selected person. If no confirmed resume profile is available, provide a resume and confirm the extracted profile.
+
+The assistant completes the save and acknowledges it before asking for more context. This order applies throughout the steps, including country choices and career-ladder review: each question or batch waits for your answers without a later save or completion message interrupting it. Situational facts such as current location, citizenship, working languages and work rights are reused when already confirmed, including applicable answers from Country Finder. Only missing material context needs clarification.
 
 A personal pay minimum is optional. If you supply one, its currency, pay basis and whether it is firm or contextual matter for the later comparison; it does not set either market target. Leaving it unspecified allows the salary research to proceed.
 
@@ -93,3 +96,5 @@ The final figures are role-specific estimates grounded in the cited snapshot, no
 ## Explore the source
 
 For implementation details, read [workflows/salary-calculator.md](https://github.com/myowinthein/agent-compass/blob/main/workflows/salary-calculator.md).
+
+The shared [question mechanism](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/question-mechanism.md) defines question ordering and answer handling across all steps.

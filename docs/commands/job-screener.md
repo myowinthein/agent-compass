@@ -29,7 +29,7 @@ flowchart TD
 Codex → $job-screener    Claude → /job-screener
 ```
 
-Use the prefix from [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). Run once in a dedicated chat, then paste one job at a time.
+Use the prefix from [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). Run once in a dedicated chat, then paste one job at a time. If a new profile is needed, confirm it first; the assistant saves it and acknowledges the save before requesting your next input. Clarification questions wait for your answers.
 
 ## Your result
 
