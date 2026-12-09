@@ -8,7 +8,7 @@ First read [skills/run-workspaces.md](../skills/run-workspaces.md). Select or cr
 
 Resolve this workflow's artifact paths using skills/workspace-files.md before accessing saved outputs. Resolve the selected prior CF/SC source separately for country names; any substantive CF ordering read retains its own readiness checks. Canonical names below use those resolved paths on legacy runs.
 
-Check if profile.md exists in the workspace. If it does not, read [prompts/shared/resume-extraction-prompt.md](../prompts/shared/resume-extraction-prompt.md) and follow it first. Wait for my resume and my confirmation of the extracted profile before continuing.
+Check if profile.md exists in the workspace. If it does not, read [prompts/shared/resume-extraction-prompt.md](../prompts/shared/resume-extraction-prompt.md) and follow it first. Wait for my resume, my confirmation of the extracted profile, and for profile.md to be saved before continuing.
 
 ## State tracking
 

@@ -4,7 +4,7 @@ Apply these instructions for all four Compass workflows in Claude or Codex.
 
 ## Questions
 
-Before the first user question, read [Question mechanism (QM)](question-mechanism.md). Apply the common map below and the selected workflow's **Question points** map, including its supporting prompts. The parent asks every question; researchers return missing facts or proposed decisions. QM preserves existing timing, scope, approvals and checkpoints. Paths with no question, including completed replays, need no QM load.
+Before the first user question, read [Question mechanism (QM)](question-mechanism.md). Apply the common map below and the selected workflow's **Question points** map, including its supporting prompts. QM's ordering and pending-question pause apply to every command and step, including asynchronous questions. The parent asks every question; researchers return missing facts or proposed decisions. QM preserves existing timing, scope, approvals and checkpoints. Paths with no question, including completed replays, need no QM load.
 
 | Shared trigger and owner | Preferred form and answer needed |
 |---|---|
@@ -70,7 +70,7 @@ For optional salary ordering, use a compatible Country Finder Relocation priorit
 
 ## Step completion
 
-The current agent executes each analysis, calculation and audit step. Verify required outputs and checks, record completion under State tracking where applicable, then continue in the same turn until a required user question or completion. Present the saved final deliverable and completion message. Research tasks return findings or missing information to the parent; they never advance state or start another step.
+The current agent executes each analysis, calculation and audit step. Verify required outputs and checks, record completion under State tracking where applicable, then continue in the same turn until a required user question or completion. While a question is pending, follow QM's pause rather than sending a step or pipeline completion message. Present the saved final deliverable and completion message once the workflow is complete. Research tasks return findings or missing information to the parent; they never advance state or start another step.
 
 For additional numeric work discovered during an audit, run the applicable helper under skills/helper-runtime.md and skills/salary-calculation-helper.md before finalising. Batch known requests and keep state unchanged until the calculations and required output checks succeed. Never save an unfinished final deliverable or guess an exact result.
 

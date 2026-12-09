@@ -20,8 +20,8 @@ Follow-ups preserve separate decisions: Single → Input for custom values, Mult
 1. Resolve form, required/optional input, choices and sensitive/attachment needs. Check exposed tools' schemas, purpose, mode and worker restrictions. Only the parent asks.
 2. Prefer a permitted native tool that represents the full question faithfully: Claude `AskUserQuestion`; Codex permitted `request_user_input`, then permitted `request_user_input_async`; future hosts their documented equivalent. Blocking input may require Plan mode. Optional-preference tools cannot carry required input or authorization unless their restrictions permit it.
 3. Use the mapped form if supported, otherwise the first compatible native alternative below, then the conversational baseline. Planned substitution is separate from rendering failure. Do not change modes, permissions or settings, or install MCP to obtain a picker.
-4. Batch independent questions with matching prerequisites within tool limits, splitting oversized batches without collapsing decisions. Dependent follow-ups wait for answers. Keep labels short and unique, identities stable, and exact country/artifact IDs visible where labels could collide.
-5. Await answers before dependent work. Async acceptance means queued, not answered: continue only independent authorized work and leave dependents pending. Never duplicate a pending native question in chat. Revalidate late replies against the current question/snapshot.
+4. Finish prerequisite writes, helper calls, readbacks and required save/progress acknowledgements before opening a question. Never dispatch them in parallel with the question. Batch independent questions with matching prerequisites within tool limits; wait for each batch's answers before opening the next. Keep labels short and unique, identities stable, and exact country/artifact IDs visible where labels could collide.
+5. Once a native question is opened, pause workflow work until the answer arrives, including with asynchronous tools: queued is not answered. Use the host's supported wait/yield mechanism. Do not write files, advance checkpoints, start another step or send progress, save acknowledgements or a final "waiting for answers" reply while the question is pending. Never duplicate it in chat. Handle user steering or cancellation under the rules below, and revalidate late replies against the current question/snapshot.
 
 ### Ordered native alternatives
 
@@ -46,6 +46,8 @@ Queued input is not a render test. Silence, empty/partial answers, None, rejecti
 ### One common conversational baseline
 
 After native alternatives are exhausted, explain each unchanged limitation once and ask in conversation. Single/Review shows original choices; Multi shows the complete numbered/ID list, exact selections/exclusions and explicit `none`; Input asks for missing facts. Preserve Skip/Cancel/Leave pending. Zero candidates need no picker; one uses Yes/Skip when confirmation is required.
+
+Finish prerequisite work and acknowledgements first. The conversational question itself is the last message before waiting for the user's answer; do not follow it with a separate completion or waiting message.
 
 Never truncate choices, collapse a subset into one choice or silently select all. If textual lists are prohibited, ask free text referencing already shown choices/IDs. With no permitted channel, report the pending decision and stop dependents. Workflow-specific safe exits still govern effects.
 
