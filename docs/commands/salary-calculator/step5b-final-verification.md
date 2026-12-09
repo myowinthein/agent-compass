@@ -25,7 +25,7 @@ flowchart TD
 
 ## Confirming your career ladder
 
-[Confirm or edit a ladder suited to your role](step5b-final-verification/detailed.html#career-ladder-procedure) before it is saved to `salary-calculator-05a-career-ladder.md`. A matching confirmed ladder is reused without another question.
+[Confirm or edit a ladder suited to your role](step5b-final-verification/detailed.html#career-ladder-procedure) before it is saved to `salary-calculator-05a-career-ladder.md`. The initial review asks "Does this career ladder match your target role and level?" A matching confirmed ladder is reused without another question; follow-ups about edits can be tailored.
 
 Saving the confirmed ladder completes substep 5a. The final step is complete only after the audit is saved and checked.
 

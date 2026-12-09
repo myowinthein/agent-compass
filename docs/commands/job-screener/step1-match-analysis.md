@@ -22,6 +22,10 @@ flowchart TD
   Decide --> Report["Return the fixed report with gaps and unknowns"]
 ```
 
+## Starting a screen
+
+When no job or application question is supplied, the initial request stays "Profile loaded. Paste a job description to screen." Clarifications about a supplied job or draft can be tailored to the missing facts.
+
 ## Verdict rules
 
 The first matching rule determines the verdict:

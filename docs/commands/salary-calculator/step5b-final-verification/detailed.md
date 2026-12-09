@@ -43,7 +43,7 @@ flowchart TD
 
 The main conversation proposes a realistic ladder for the actual IT role, such as engineering, product, design, data or security. It does not assume every candidate follows a backend-engineering path.
 
-You review the full ladder and confirm it or request changes before it is saved. A previously confirmed ladder is reused only when it matches this role and target level; file existence alone is insufficient. A material mismatch needs clarification without silently replacing the old evidence.
+You review the full ladder with the consistent question "Does this career ladder match your target role and level?" Confirm it or request changes before it is saved. Follow-ups can address your specific edits without repeating settled decisions. A previously confirmed ladder is reused only when it matches this role and target level; file existence alone is insufficient. A material mismatch needs clarification without silently replacing the old evidence.
 
 Saving the ladder completes substep 5a. The final step is complete only after the audit is saved and its required checks pass. A calculable search needs this audit, which runs on your current model and effort.
 

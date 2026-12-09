@@ -17,6 +17,8 @@ If the source has no readable nonempty scope, offer the user's own list or the d
 
 ## Show and ask
 
+Use the questions and option order below verbatim under QM. In an initial CF/SC questionnaire, this is the country item at the caller's fixed position; resolve required scope readbacks and display its full list before opening the batch. A conditional default review or custom-list follow-up stays a separate decision after its triggering answer, without reopening answered intake items.
+
 Print every country in ordinary chat before the question. Name the source command and identify its search with a brief label/date or saved path when needed; never expose chat IDs. Long lists can use continent groups where available or short lines in source order. Never truncate the list, hide it solely in a file/tool payload or put every country into a separate choice.
 
 Introduce the displayed list with: "Your last [command] search used:". After the full list, ask: "Reuse this country list?" Offer **Reuse this list / Choose other countries / Use the default list**, allowing a replacement list or explicit edits through normal custom input. Do not repeat a long list inside the question panel. Use the QM equivalents when the host cannot represent all three choices.

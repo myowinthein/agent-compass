@@ -26,7 +26,7 @@ flowchart TD
 
 The assistant reuses confirmed facts, asking only for relevant gaps. Citizenship/passport nationality and existing country-specific status or work rights are separate. One language question asks which languages you are willing and able to use at work. A salary floor is optional; its currency and pay basis are needed only when supplied. Age is asked later only if a specific official rule makes it relevant, and you may decline.
 
-Only unclear target roles, seniority or material facts need clarification.
+If role or seniority is unclear, it is settled first. The initial questionnaire then follows a fixed order: location, citizenship, work rights, working languages, Remote time difference, Relocation deadline, countries and optional monthly pay. Answered items are omitted; the rest use consistent wording and consecutive numbering. Follow-up clarifications can adapt to unclear replies.
 
 ## Your preferences
 

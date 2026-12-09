@@ -15,6 +15,14 @@ Use the runtime/workflow **Question points** maps for questions in their support
 
 Follow-ups preserve separate decisions: Single → Input for custom values, Multi → Review for repairs requiring approval, Review → Input for corrections. Selection authorizes only what the workflow and shown action explicitly cover. Country selection never confirms candidate facts, completed research or overwrites. Preserve profile-save, ladder and repair gates.
 
+## Consistent initial questions
+
+For the first presentation of a routine command or step question, use its owning source's wording and option order verbatim. Substitute only actual values in labelled placeholders; keep contextual facts, source lists and explanations outside the question. This includes run/person selection, resume requests and profile review, CF/SC intake and country selection, PF country/report choices, JS's first JD request and SC's career-ladder review. Do not invent a questionnaire for a step that has none.
+
+For initial questionnaires, follow the caller's defined topic order. Omit already answered or inapplicable items, then number the remaining questions consecutively from 1. Keep one topic per item; never combine deadline and pay or turn optional items into one catch-all question. Native presentations retain those visible numbers in the question text; conversational lists use the same numbering. When host limits require several batches, keep the order and continue the numbering across batches, waiting between them. Standalone questions have no questionnaire number; option labels/IDs remain separate from question numbers.
+
+Missing or unclear replies, material later facts, conditional research questions and recovery/repair choices may use tailored wording and grouping under their owning rules. Preserve required facts, distinct decisions, optionality and existing approvals. This flexibility does not permit rewriting an initial question merely because a different person or model is running it. Host fallbacks may change the control, not the canonical question's wording or order.
+
 ## Route once, then ask
 
 1. Resolve form, required/optional input, choices and sensitive/attachment needs. Check exposed tools' schemas, purpose, mode and worker restrictions. Only the parent asks.

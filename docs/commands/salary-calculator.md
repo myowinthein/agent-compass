@@ -33,7 +33,7 @@ New chats start fresh. In the same chat, a matching completed search offers View
 Codex → $salary-calculator    Claude → /salary-calculator
 ```
 
-Use the prefix from [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). The workflow loads or confirms your resume profile, reuses relevant situational facts and confirms countries before research. A newly confirmed profile is saved and acknowledged before the next questions; the workflow waits for your answers at each question. A personal pay minimum is optional; you do not need to know your expected salary first.
+Use the prefix from [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). The workflow loads or confirms your resume profile, reuses relevant situational facts and confirms countries before research. A newly confirmed profile is saved and acknowledged before the next questions. Initial questions use consistent wording and order, with only unanswered items numbered; later clarifications adapt to your replies. A personal pay minimum is optional; you do not need to know your expected salary first.
 
 ## What to expect
 

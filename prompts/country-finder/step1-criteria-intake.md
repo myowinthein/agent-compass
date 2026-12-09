@@ -8,24 +8,24 @@ These are two separate tracks. Do not blend them. Every question, list, and scor
 ## CANDIDATE PROFILE:
 Read profile.md from the workspace and use it as the candidate profile.
 
-Settle a materially ambiguous target role or seniority with a targeted question before research, without re-confirming a clear target. Use the desired role if stated, otherwise the current/most recent role; do not infer level solely from years. Save the settled role/level and relevant dated candidate context as prose in the criteria file for later compatibility checks, keeping existing criteria labels unchanged.
+If target role or seniority is materially ambiguous, first ask: "What role and level should we research?" Do not re-confirm a clear target. Use the desired role if stated, otherwise the current/most recent role; do not infer level solely from years. Save the settled role/level and relevant dated candidate context as prose in the criteria file for later compatibility checks, keeping existing criteria labels unchanged.
 
 ## CANDIDATE SITUATIONAL PROFILE:
 Read and apply [skills/situational-profile-questions.md](../../skills/situational-profile-questions.md).
 
-Reuse explicit search answers already supplied for this run. Ask only the unresolved questions below whose answers can change research scope, access, fit, priority or a concrete next action. Batch independent questions with the missing situational facts under QM. Keep questions compact; do not append agent handling rules to the questionnaire. Wait for required answers; optional pay/timing details may remain "not specified" without blocking discovery. Do not ask merely to fill a field or prepare another command.
+Reuse explicit search answers already supplied for this run. The initial questionnaire has this fixed order: shared core questions (location, citizenship, work rights, working languages), Remote time difference, Relocation deadline, country selection, then the shared Country Finder pay question. Use the canonical wording from each owner and QM's omission, numbering and batching rules; keep pay after country selection rather than in a separate situational intake. Ask only unresolved questions whose answers can change research scope, access, fit, priority or a concrete next action. Wait for required answers; optional pay/timing details may remain "not specified" without blocking discovery. Do not ask merely to fill a field or prepare another command.
 
-## Phase 1 — Remote track criteria:
+## Remote track criterion:
 
-1. What's your maximum time difference for remote work? (hours, or "no limit")
+For Remote work, what is the maximum time difference you would accept from your current base? Give a number of hours or say "no limit".
 
-## Phase 2 — Visa sponsorship track criteria:
+## Visa sponsorship track criterion:
 
-1. Any firm relocation deadline? (optional; date/timeframe, or "none")
+For visa-sponsored Relocation, do you have a firm deadline? Give a date or timeframe, or say "none". This is optional.
 
 This asks for a constraint, not an urgency rating. Preserve an existing "no rush" answer; an unanswered deadline stays "not specified".
 
-## Phase 3 — Countries to research:
+## Countries to research:
 
 Read and apply [skills/country-selection.md](../../skills/country-selection.md). Use its standard question for an exact supplied list, the preceding CF/SC search's full scope or the displayed default. Resolve this once during intake; Step 2 reuses the confirmed list rather than asking again. Do not ask a separate exclusion question or automatically add countries.
 

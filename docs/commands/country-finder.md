@@ -31,7 +31,7 @@ New chats start fresh. In the same chat, a matching completed search offers View
 Codex → $country-finder    Claude → /country-finder
 ```
 
-Use the prefix from [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). No country argument is needed. If you have no saved profile, provide your resume; its name can identify the person. Review the extraction and reply **yes** to save it, or list corrections. The assistant confirms the save before asking the next intake questions, then waits for your answers.
+Use the prefix from [Setup]({{ '/docs/setup/' | relative_url }}#run-a-command). No country argument is needed. If you have no saved profile, provide your resume; its name can identify the person. Review the extraction and reply **yes** to save it, or list corrections. The assistant confirms the save before intake. Initial questions use consistent wording and order, with only unanswered items numbered; later clarifications adapt to your replies.
 
 ## What to expect
 

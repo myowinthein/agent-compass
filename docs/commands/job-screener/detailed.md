@@ -41,7 +41,7 @@ flowchart TD
 
 Use a dedicated chat and run job-screener. If the selected person has no profile yet, provide a resume and confirm the extracted profile.
 
-The assistant finishes saving a newly confirmed profile and acknowledges the save before requesting your next input. Once setup is ready, paste one job description or application question at a time. If screening or drafting needs a clarification, the assistant waits for your answer; a save or completion message should not interrupt the question.
+The assistant finishes saving a newly confirmed profile and acknowledges the save before requesting your next input. Once setup is ready, paste one job description or application question at a time. Resume requests, profile confirmation and session choices have consistent wording and option order. If no job or application question was supplied, setup ends with "Profile loaded. Paste a job description to screen." Later screening and drafting questions can be tailored to missing or unclear facts. The assistant waits for your answer; a save or completion message should not interrupt the question.
 
 A new chat or a different person gets a separate run. A replacement resume or a different profile version starts a fresh run while preserving the earlier profile. Ordinary follow-up questions about a job stay in the selected run instead of restarting intake.
 

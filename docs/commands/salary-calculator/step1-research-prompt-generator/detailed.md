@@ -41,6 +41,8 @@ flowchart TD
 
 Your confirmed resume and applicable situational answers supply the candidate context. A profile reused from Country Finder does not need another full questionnaire. Location and work rights help distinguish an overseas applicant from someone already able to work in the target market; accepted working languages matter to actual role opportunities. The role and seniority need clarification only when the target is unclear.
 
+The initial questionnaire keeps this order: location, citizenship, work rights, working languages, countries, then optional monthly pay. Known answers are omitted before the remaining questions are numbered consecutively. Questions keep their initial wording, and any smaller host-sized batches continue the same sequence. Clarifications about missing or unclear replies remain flexible.
+
 You can leave your personal pay minimum unspecified. If supplied, it is a comparison against the researched targets, with its currency, gross/net basis and firm-versus-context meaning kept clear. It is not an expected salary you must invent before the command can help you.
 
 General immigration restrictions and employer behavior come from research. A concrete personal circumstance may need clarification, but you are not asked to estimate citizenship-related hiring risk. Age is requested only when an official rule could change the relevant visa category or salary requirement. An age band can be enough; declining leaves that check conditional without preventing salary research.

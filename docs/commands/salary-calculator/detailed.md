@@ -57,7 +57,9 @@ flowchart TD
 
 Run salary-calculator for the selected person. If no confirmed resume profile is available, provide a resume and confirm the extracted profile.
 
-The assistant completes the save and acknowledges it before asking for more context. This order applies throughout the steps, including country choices and career-ladder review: each question or batch waits for your answers without a later save or completion message interrupting it. Situational facts such as current location, citizenship, working languages and work rights are reused when already confirmed, including applicable answers from Country Finder. Only missing material context needs clarification.
+The assistant acknowledges a completed profile save before further questions. Routine first questions, including country choices and career-ladder review, keep their wording and order. Unanswered intake items are numbered consecutively across batches. Follow-ups can adapt; each batch waits for your reply without an interrupting save or completion message.
+
+Situational facts such as current location, citizenship, working languages and work rights are reused when already confirmed, including applicable answers from Country Finder. Only missing material context needs clarification.
 
 A personal pay minimum is optional. If you supply one, its currency, pay basis and whether it is firm or contextual matter for the later comparison; it does not set either market target. Leaving it unspecified allows the salary research to proceed.
 

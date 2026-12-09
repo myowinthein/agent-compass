@@ -24,7 +24,7 @@ flowchart TD
 
 ## Starting information
 
-The assistant reuses confirmed location, passport nationality, working languages and work rights from your profile or earlier answers. A personal pay minimum is optional and does not determine the researched targets. You are not asked to judge general immigration risk; age is requested only when a specific official visa rule makes it relevant, and you may decline.
+The assistant reuses confirmed location, passport nationality, working languages and work rights from your profile or earlier answers. Initial questions follow a fixed order: location, citizenship, work rights, working languages, countries and optional monthly pay. Answered items are omitted; the rest use consistent wording and consecutive numbering. Follow-up clarifications can adapt to unclear replies. A personal pay minimum does not determine the researched targets. You are not asked to judge general immigration risk; age is requested only when a specific official visa rule makes it relevant, and you may decline.
 
 ## Choosing countries
 

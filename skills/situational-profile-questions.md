@@ -7,15 +7,24 @@ description: Reuse confirmed candidate facts and collect material missing situat
 
 If situational-profile.md exists in the selected run, reuse it without restarting intake. Otherwise read the confirmed profile.md and this person's explicit answers in the selected run. Reuse applicable location, citizenship, languages, status and preferences; ask only for material missing or conflicting facts. Do not infer current facts from stale history, work rights from residence/citizenship, or acceptable working languages from spoken ability.
 
-Use these short questions only for unresolved context needed by the caller. Batch independent missing facts within QM limits. Keep the answer-handling instructions below agent-facing; add only a brief hint when needed for a usable answer.
+Use the canonical questions below only for unresolved context needed by the caller, under QM's initial-question wording and numbering rules. Keep answer-handling instructions agent-facing; any necessary context goes before the questions rather than changing their wording.
 
 For Country Finder and Salary Calculator, location, citizenship, working languages and relevant work rights/status are core context. Ask once for missing core answers before proceeding; an omission is not an explicit unknown or declined answer. Accept an actual unknown/decline without repeating the question or inventing the fact.
 
+### Core questions, in order
+
 1. Where are you currently based?
-2. What is your citizenship or passport nationality?
-3. Which languages are you willing and able to work in?
-4. What work rights or immigration status do you hold, and where? (country + status)
-5. Do you have a minimum monthly pay requirement? (optional)
+2. What citizenship or passport nationalities do you hold?
+3. What immigration status or work rights do you hold, and in which countries? Include any known work restrictions. "None" or "unknown" is fine.
+4. Which languages are you willing and able to use as your main working language?
+
+### Optional pay question
+
+Ask this last in the caller's initial questionnaire, after its country question. For Country Finder use: "Do you have a minimum monthly pay requirement for Remote work, Relocation, or both? If so, give the amount, currency, and whether it is gross base or take-home pay. This is optional."
+
+For Salary Calculator use: "Do you have a minimum monthly pay requirement? If so, give the amount, currency, and whether it is gross base or take-home pay. This is optional."
+
+CF/SC combine missing core questions with their initial search questions in the caller's defined order, rather than asking a separate situational questionnaire first. Reuse confirmed facts and save obtained situational answers before research. A later material gap uses flexible clarification, including on a legacy resume; it does not restart this initial questionnaire. Job Screener does not launch this intake.
 
 ## Answer handling
 

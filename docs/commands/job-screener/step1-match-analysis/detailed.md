@@ -35,6 +35,10 @@ flowchart TD
   Report --> Wait(["Wait for the next job or application question"])
 ```
 
+## Starting a screen
+
+With no job or application question supplied, the initial request is always "Profile loaded. Paste a job description to screen." A supplied job needs no repeat request. Later questions can address an unclear job boundary or missing material facts in context.
+
 ## Verdict rules
 
 Apply the first supported rule in this order:

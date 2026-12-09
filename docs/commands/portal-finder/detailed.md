@@ -46,7 +46,7 @@ This makes the workflow useful both after a broader country decision and for a q
 
 The assistant looks for the most recently saved report for the chosen country, including searches from earlier chats. If one exists, it shows when the report was saved, the date of its evidence and whether that evidence was live, supplied, mixed or unverified. Coverage limits remain visible. You can choose **View saved results** or **Run a fresh search**; a request that already makes that choice needs no repeated question.
 
-The assistant finishes showing the report context before opening the choice and waits for your answer before continuing. The same pause applies to country or research-access questions, without a later status or completion message interrupting them.
+The assistant finishes showing the report context before opening the choice and waits for your answer before continuing. The initial country question and saved-report choice keep the same wording and option order across runs. A supplied country or explicit report choice needs no repeat question. Follow-ups about ambiguous locations or research access can be tailored. Each question waits for your answer, without a later status or completion message interrupting it.
 
 Viewing shows the saved report unchanged and ends the command, including older group labels or warning notes. Its original date describes the earlier research; the portals have not been checked again. Older reports are available when you ask for them, while the normal choice stays focused on the latest saved report.
 

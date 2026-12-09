@@ -24,22 +24,19 @@ Criteria intake turns your background and preferences into a usable research bri
 
 ```mermaid
 flowchart TD
-  Start(["Read your resume profile<br/>Clarify target role or seniority if needed"]) --> Existing{"Saved situational profile?"}
-  Existing -->|Yes| Reuse["Reuse saved background<br/>Ask only for material missing details"]
-  Existing -->|No| Background["Reuse confirmed resume facts<br/>Ask only for material missing location, citizenship,<br/>working languages and work rights<br/>Offer an optional pay floor"]
-  Background --> BackgroundClear{"Answers clear?"}
-  BackgroundClear -->|No| ClarifyBackground["Ask for clarification<br/>Wait for your answer"]
-  ClarifyBackground --> BackgroundClear
-  BackgroundClear -->|Yes| SaveBackground["Save situational-profile.md"]
-
-  Reuse --> Criteria["Reuse settled preferences; ask only for gaps<br/>Remote: timezone limit or no limit<br/>Sponsorship: optional firm deadline<br/>Your own countries, a previous list or the default"]
-  SaveBackground --> Criteria
-  Criteria --> CriteriaClear{"Required context settled?"}
-  CriteriaClear -->|No| ClarifyCriteria["Ask for clarification<br/>Wait for your answer"]
-  ClarifyCriteria --> CriteriaClear
-  CriteriaClear -->|Yes| Save["Save preferences and target role<br/>country-finder-01-criteria.md<br/>Confirm it was saved"]
-  Save --> Continue(["Continue automatically to Step 2<br/>Country discovery"])
+  Start["Read confirmed profile and saved answers<br/>Settle unclear target role or seniority"] --> Intake["Ask unanswered intake items in fixed order<br/>Keep separate questions and consecutive numbering"]
+  Intake --> Clear{"Required answers clear?"}
+  Clear -->|No| Clarify["Tailor follow-up questions<br/>Wait for your answer"]
+  Clarify --> Clear
+  Clear -->|Yes| Save["Save criteria and any new situational profile<br/>Confirm the save"]
+  Save --> Continue["Continue to Country discovery"]
 ```
+
+## Initial question order
+
+After any necessary role clarification, intake covers location, citizenship, work rights, working languages, Remote time difference, Relocation deadline, countries and optional monthly pay, in that order. Each topic has consistent initial wording and its own item. Known answers are omitted before the remaining questions are numbered from 1. If the host needs smaller batches, numbering continues across them and each batch waits for your reply.
+
+For example, when Bangkok and your target role are already known, the list starts with citizenship, followed by work rights and working languages. Deadline and pay remain separate optional questions. Unclear replies can receive tailored follow-ups without restarting the questionnaire or repeating settled answers.
 
 ## Your background
 
@@ -49,7 +46,7 @@ Missing situational context can include location, passport nationality and count
 
 One question asks which languages you are willing and able to use as the main working language. It avoids a separate inventory of every spoken language, while retaining those already in the resume. Proficiency needs clarification only when it can change the assessment. Research checks actual workplaces; a country's official language alone is not a reason to exclude it.
 
-A salary floor is optional. If you supply one, its amount, currency and gross/net basis are needed for a valid comparison. A contextual preference is preserved without becoming an exclusion; the agent clarifies that distinction only when ambiguous. Leaving the amount unspecified does not create a zero floor or prevent discovery.
+A salary floor is optional and is asked last, separately from the deadline. If you supply one, identify whether it applies to Remote, Relocation or both, along with its amount, currency and gross/net basis for a valid comparison. A contextual preference is preserved without becoming an exclusion; the agent clarifies that distinction only when ambiguous. Leaving the amount unspecified does not create a zero floor or prevent discovery.
 
 The agent researches general immigration restrictions and employer evidence rather than asking you to judge citizenship-related risk. A personal circumstance may need a targeted question when relevant. Age is deferred until an official rule could change an assessed route or salary category; the question explains why it matters and requests only the necessary detail. You may decline, leaving that check conditional.
 

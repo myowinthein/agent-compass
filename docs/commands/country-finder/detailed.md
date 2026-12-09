@@ -68,7 +68,7 @@ Run country-finder in a chat for the person being assessed. The assistant uses a
 
 If a profile is missing, review the extracted resume and reply **yes** to save the version shown, or give corrections. A revised profile is shown before its save decision; approving an unchanged version does not trigger another full review.
 
-The assistant finishes saving your confirmed profile and acknowledges it before opening the criteria questions. Relevant situational facts are collected separately rather than guessed from job titles or nationality. Throughout the steps, each question or batch waits for your answers before the workflow continues; a save or completion message should not interrupt an unanswered question.
+The assistant saves your confirmed profile and acknowledges it before criteria intake. Routine first questions across the command and its steps keep their wording and order. Intake omits answered items and numbers the rest consecutively across any smaller batches, keeping deadline and pay separate. Follow-up clarifications adapt to your replies. Each batch waits for your answers without an interrupting save or completion message.
 
 A new chat starts a fresh search. In the same chat, a completed matching search offers View previous results or Start fresh; an unfinished search offers Resume or Start fresh. Earlier runs remain preserved, and another person's profile is not selected by recency.
 
