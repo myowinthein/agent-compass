@@ -8,6 +8,7 @@ permalink: /docs/commands/country-finder/detailed.html
 title_category: Details
 description: "Country Finder helps decide where to spend your application effort. It investigates cross-border Remote work and employer-sponsored relocation separately, then turns the evidence into priorities for your confirmed profile."
 source_files:
+  - prompts/shared/job-focus.md
   - prompts/shared/question-mechanism.md
   - skills/country-assessment-rules.md
   - skills/run-workspaces.md
@@ -100,7 +101,13 @@ For example, a close role match and recurring hiring can justify Investigate nex
 
 Only explicit exclusions skip detailed research. Incomplete tasks need recovery; completed searches can still finish with documented unresolved findings. Fully excluded tracks remain accounted for, and an empty country list needs a revised scope or a stop.
 
-The final Summary records the audited fits. Salary Calculator can offer the full country list for a new salary search without inheriting these fit conclusions; [Portal Finder](../portal-finder.html) can help find job boards for one chosen country. Neither follow-up happens automatically.
+The final Summary records the audited fits. Salary Calculator can offer the full country list when you start a new salary search, and [Portal Finder](../portal-finder.html) can help find job boards for one chosen country.
+
+### Job Focus
+
+When a Country Finder run finishes and you have a compatible completed Salary Calculator run in the same chat, you can choose **Show Job Focus** or **Skip**. Job Focus combines the saved results for countries in both searches. It gives each country a separate Remote and Visa Sponsorship row, grouped into Must, Selective, High-paying roles only or Avoid. A country can be Must for Visa Sponsorship and still need verification for Remote if you lack pay evidence for your actual working location.
+
+Job Focus uses your confirmed pay minimum for each path. If a comparison needs a minimum or pay basis you haven't supplied, you can provide it for the report or leave the affected rows unresolved. The optional table appears in chat and uses the saved evidence.
 
 ## Explore the source
 
@@ -111,3 +118,5 @@ The shared [assessment framework](https://github.com/myowinthein/agent-compass/b
 The [run-selection rules](https://github.com/myowinthein/agent-compass/blob/main/skills/run-workspaces.md) and [resume intake prompt](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/resume-extraction-prompt.md) define identity handling and profile confirmation.
 
 The shared [question mechanism](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/question-mechanism.md) defines question ordering and answer handling across all steps.
+
+The [Job Focus prompt](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/job-focus.md) defines the comparison and tiers.

@@ -204,6 +204,8 @@ After saving, show the saved benchmark-reference notice when applicable, then th
 
 Then tell me the pipeline is complete: if revised, "Salary Calculator is complete. [N] countries audited, recalibration applied. See the table above. Full audit saved to salary-calculator-05b-final-results.md." If unchanged and supported, "Salary Calculator is complete. [N] countries audited, no recalibration needed. See the table above. Full audit saved to salary-calculator-05b-final-results.md." If any country's market calibration is inconclusive, replace the recalibration clause with "[recalibration applied / no salary recalibration applied]; market verification inconclusive for [M] countries" as appropriate, and save each affected country's reason in Summary. Use singular "country" when a count is one. Process completion does not mean every market assumption was verified.
 
+Follow the shared step-completion rule. The workflow handles the optional Job Focus offer separately after checkpoint verification and presentation of this final.
+
 Overall Principles
 
 - Be analytical.

@@ -8,6 +8,7 @@ permalink: /docs/commands/salary-calculator/detailed.html
 title_category: Details
 description: "Salary Calculator builds an evidence-based salary framework for your role in selected countries. It separates two local-employer segments, estimates only supported adjustments and audits the resulting targets before presenting the final comparison."
 source_files:
+  - prompts/shared/job-focus.md
   - prompts/shared/question-mechanism.md
   - workflows/salary-calculator.md
 ---
@@ -95,8 +96,14 @@ The workflow continues with obtained evidence rather than asking you to supply m
 
 The final figures are role-specific estimates grounded in the cited snapshot, not guaranteed offers. Country Finder may later offer the saved research country names without inheriting these conclusions. See [calculation runtime](step4-table-calculation.html#calculation-runtime) for the execution and fallback requirements.
 
+### Job Focus
+
+If Salary Calculator finishes and you already have a compatible completed Country Finder result in the same chat, choose **Show Job Focus** to get a separate table for countries shared by both runs. It compares your personal pay minimum with attainable pay and checks access on each path. For example, strong local pay with limited employer sponsorship goes under **Selective**. The same country's Remote row uses cross-border evidence from Country Finder. Choose **Skip** to end after the salary table.
+
 ## Explore the source
 
 For implementation details, read [workflows/salary-calculator.md](https://github.com/myowinthein/agent-compass/blob/main/workflows/salary-calculator.md).
 
 The shared [question mechanism](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/question-mechanism.md) defines question ordering and answer handling across all steps.
+
+The [Job Focus prompt](https://github.com/myowinthein/agent-compass/blob/main/prompts/shared/job-focus.md) defines the comparison and tiers.

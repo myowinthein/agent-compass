@@ -36,6 +36,8 @@ A supported international adjustment is optional. When it cannot be estimated, u
 
 Step 5 audits the saved dated evidence without offering a refresh question. Keep supported dated facts with their as-of limitations; an unsupported current visa state/amount becomes Unknown, not a guessed pass or block. Missing market calibration stays inconclusive. Continue with defensible values and record remaining gaps. Only an explicit user-initiated evidence update may introduce fresh sources; preserve earlier files and cite its source, access/as-of dates and scope in the final audit.
 
+After completing Step 5 and verifying the final checkpoint, follow [Job Focus](../prompts/shared/job-focus.md) to check for a completed Country Finder result.
+
 ## Question points
 
 Use [question mechanism (QM)](../prompts/shared/question-mechanism.md) and the shared runtime's common question map. These forms also govern the named supporting prompts; ask only when their existing conditions require it.
@@ -50,3 +52,4 @@ Use [question mechanism (QM)](../prompts/shared/question-mechanism.md) and the s
 | Adjustment/calculation context, invalid units or changed scope; prompts/salary-calculator/step3-international-adjustment.md and prompts/salary-calculator/step4-table-calculation.md | Ask only for material candidate facts or genuine input/file repair. Missing evidence is recorded as unverified or skipped; missing adjustment alone uses benchmark references. Existing execution/manual-arithmetic choices remain separate from research collection. |
 | Career ladder; prompts/salary-calculator/step5a-career-ladder.md | Review of the full proposed ladder before saving; Input for corrections or material mismatch with a saved ladder, then show the revision for confirmation. Reuse an established confirmed ladder for the same target. |
 | Audit evidence gaps; prompts/salary-calculator/step5b-final-verification.md | Continue on supported dated evidence with explicit uncertainty; do not ask for refreshed/manual evidence or a retry choice. User-initiated updates follow the existing preservation and provenance rules. |
+| Optional Job Focus after completion; prompts/shared/job-focus.md | Single to show or skip. After opt-in, Input only for an unresolved pay comparison amount or basis. |

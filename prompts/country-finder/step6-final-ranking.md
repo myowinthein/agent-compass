@@ -100,4 +100,4 @@ Completed results replay as saved: do not migrate or rewrite an older four-colum
 
 Final response gate: show only the two rendered priority tables and this completion message, using the resolved saved filename: "Country Finder is complete. Results are saved to country-finder-06-final-results.md. Remote and Relocation priorities are assessed separately; Investigate next identifies conditions to verify before focusing applications." When no track has an assessed fit, replace the last sentence with "Application priorities remain unresolved; the tables identify the research gaps." Do not append audit findings, scoring-change commentary, check summaries, file lists or execution notes. Keep those details in the saved file. Completed legacy replays retain their saved table format.
 
-Step complete. Follow the step-completion rule in prompts/shared/runtime.md.
+Step complete. Follow the step-completion rule in prompts/shared/runtime.md. The workflow handles the optional Job Focus offer separately after checkpoint verification and presentation of this final.

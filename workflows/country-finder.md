@@ -31,6 +31,8 @@ Apply the shared runtime's changed-input and repair rule on unfinished resumes. 
 5. Read [prompts/country-finder/step5-scoring.md](../prompts/country-finder/step5-scoring.md) and follow it exactly on the current agent.
 6. Read [prompts/country-finder/step6-final-ranking.md](../prompts/country-finder/step6-final-ranking.md) and follow it exactly on the current agent. This final audit always runs and produces independently ordered Remote and Relocation tables.
 
+After completing Step 6 and verifying the final checkpoint, follow [Job Focus](../prompts/shared/job-focus.md) to check for a completed Salary Calculator result.
+
 ## Question points
 
 Use [question mechanism (QM)](../prompts/shared/question-mechanism.md) and the shared runtime's common question map. These forms also govern the named supporting prompts; ask only when their existing conditions require it.
@@ -45,3 +47,4 @@ Use [question mechanism (QM)](../prompts/shared/question-mechanism.md) and the s
 | Ambiguous region, legacy unconfirmed open scope or empty selection; prompts/country-finder/step2-country-discovery.md | Input only for ambiguous boundaries; use the existing repair choice before changing legacy scope intent. Empty scope asks for revised countries or stop. Resumes keep their saved scope. |
 | Research collection, boundary ambiguity and missing-country repair; prompts/country-finder/step2-country-discovery.md, prompts/country-finder/step3-research-prompt-generator.md and prompts/country-finder/step4-data-validation.md | Use the common research/helper map: Input for missing results or boundaries; Single for actual repair routes. A no-eligible-track scope-only record and a reported rejection do not themselves require a question. |
 | Scoring/final-audit missing facts, optional salary provenance or contradicted exclusions; prompts/country-finder/step5-scoring.md and prompts/country-finder/step6-final-ranking.md | Use the common clarification, upstream and repair forms before continuing; no extra approval of ordinary scores, ranking or final output. |
+| Optional Job Focus after completion; prompts/shared/job-focus.md | Single to show or skip. After opt-in, Input only for an unresolved pay comparison amount or basis. |
