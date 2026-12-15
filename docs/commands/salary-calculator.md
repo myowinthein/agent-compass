@@ -49,6 +49,6 @@ Adjustment, calculation review and the final audit use your current model and ef
 
 Chat shows local-currency annual and monthly targets for both segments, alongside the Visa salary rule. Targets are never raised to clear a visa rule or personal minimum. Inconclusive findings remain explicit.
 
-The audit is saved to `salary-calculator-05b-final-results.md` and `.salary-calculator-state.json` tracks progress. If a compatible [Country Finder](country-finder.html) result is already saved for you in this chat, you can choose **Job Focus** after the audit to compare pay and hiring access for the shared countries. A later [Country Finder search](country-finder/step2-country-discovery.html#choosing-countries) can also offer the saved country names for its scope.
+The audit is saved to `salary-calculator-05b-final-results.md` and `.salary-calculator-state.json` tracks progress. If a compatible [Country Finder](country-finder.html) result is already saved for you in this chat, you can choose **Job Focus** after the audit. Its four tiers show where pay and hiring access align and which path to prioritize. A later [Country Finder search](country-finder/step2-country-discovery.html#choosing-countries) can also offer the saved country names for its scope.
 
 See [Calculation runtime](salary-calculator/step4-table-calculation.html#calculation-runtime) for Python requirements.

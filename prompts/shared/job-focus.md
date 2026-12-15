@@ -14,7 +14,7 @@ Choices are **Show Job Focus** and **Skip**. Skip, cancellation or an unanswered
 
 Bind the opt-in to both run IDs and resolved final paths. Recheck the same pair after opt-in and any later question before using it. If either saved result was replaced or is no longer usable, explain the change and end this comparison. Analyze on the current agent using the saved evidence and applicable user-confirmed clarifications. Read the underlying saved research or shown work only as needed. Keep both finals and checkpoints read-only. The comparison needs no new research or workspace artifact.
 
-## Group each country and path
+## Assess each path
 
 Assess each shared country separately for **Remote (R)** and **Visa Sponsorship (VS)**. Reuse the applicable confirmed personal pay minimum for each path. If a missing or conflicting amount, currency, period, basis or path would change a classification, ask for the necessary comparison input once after opt-in and allow the user to continue without it. Keep this answer local to the report. A context-only amount can serve as the comparison benchmark with the user's confirmation and stays context-only.
 
@@ -22,15 +22,28 @@ Use [salary comparison rules](../../skills/salary-comparison-rules.md) and saved
 
 Use the audited findings and [country assessment rules](../../skills/country-assessment-rules.md) for access. **Good** access needs evidence of suitable recurring opportunities and applicable cross-border hiring or employer sponsorship. **Limited** needs a supported restriction, scarce accessible opportunities or substantial fit constraint. Missing evidence stays unresolved. For VS, require the applicable route as well as employer willingness. A salary rule or the right to work without sponsorship alone cannot establish that path. Keep a supported hard exclusion visible with its reason. A pay-floor finding informs the pay axis only, including when Country Finder excludes Remote on pay alone.
 
+## Group countries
+
+Assign a tier to each path using comparable pay and hiring access for the same role and opportunity set on that path. Put each country in the first tier below that either path independently supports.
+
 | Tier | Pay | Access |
 |---|---|---|
 | Must | Meets minimum | Good |
-| Selective | Meets minimum | Limited |
-| High-paying roles only | Below minimum | Good |
+| Selective | Below minimum | Good |
+| Watchlist | Meets minimum | Limited |
 | Avoid | Below minimum | Limited |
 
-For **High-paying roles only**, name a credible higher-paying employer segment or opportunity when supported. Otherwise say that qualifying pay has not been established and make verification the next action. For any supported hard exclusion independent of pay, show **Excluded** with its reason. For insufficient evidence or a missing comparison amount, show **Needs verification** with the specific gap. These statuses stay outside the four tiers. Do not turn uncertainty into Avoid or infer hiring probabilities.
+For **Selective**, use a short note to identify any supported higher-paying opportunity worth checking. For a supported hard exclusion independent of pay, keep that path out of the tier comparison and show **Excluded**. When missing evidence could change the tier or priority path, flag **Needs verification** with the specific gap. Leave a country outside the tier tables if neither path has a supported tier, or if its only supported tier is Avoid and the other path is unresolved. Account for those countries in the notes.
 
 ## Show Job Focus
 
-In a separate chat response headed **Job Focus**, show one table with **Country**, **Path**, **Tier**, **Pay vs minimum**, **Access evidence** and **Next action**. Use one row per country and path in tier order above, followed by unresolved or excluded rows. Include the material basis or limitation behind each decision and refer to the two saved reports for dated evidence.
+In a separate chat response headed **Job Focus**, use these four section headings in order. Explain once that ⬆️ means pay meets the minimum or opportunity is good, and ⬇️ means pay is below the minimum or opportunity is limited.
+
+- **Must – Salary ⬆️ Opportunity ⬆️**
+- **Selective – Salary ⬇️ Opportunity ⬆️**
+- **Watchlist – Salary ⬆️ Opportunity ⬇️**
+- **Avoid – Salary ⬇️ Opportunity ⬇️**
+
+Use **Country**, **Remote Fit**, **Sponsorship Fit** and **Priority path** as the four columns in each tier table. Show the saved audited fits from Country Finder side by side, using **Unknown** for an unscored fit and **Excluded (pay)** for an exclusion based only on pay. Carry over country flags where present. Under **Priority path**, use **Remote** or **Sponsorship** for the path that qualifies the country for its tier, **Both** when each independently qualifies it for the same tier, and **None** in Avoid. Use “No countries in this tier” for an empty group.
+
+Below the tables, use brief notes for material pay or access limitations, including unresolved countries and hard exclusions. Refer to the two saved reports for dated evidence and identify the basis and source of any new currency comparison. Before sending, check that a country occurs in at most one group, that each named priority path supports its group's pay and opportunity conditions, and that every shared country is accounted for in a group or the notes.

@@ -105,9 +105,9 @@ The final Summary records the audited fits. Salary Calculator can offer the full
 
 ### Job Focus
 
-When a Country Finder run finishes and you have a compatible completed Salary Calculator run in the same chat, you can choose **Show Job Focus** or **Skip**. Job Focus combines the saved results for countries in both searches. It gives each country a separate Remote and Visa Sponsorship row, grouped into Must, Selective, High-paying roles only or Avoid. A country can be Must for Visa Sponsorship and still need verification for Remote if you lack pay evidence for your actual working location.
+When a Country Finder run finishes and you have a compatible completed Salary Calculator run in the same chat, you can choose **Show Job Focus** or **Skip**. Job Focus groups the shared countries into Must, Selective, Watchlist and Avoid. Each grouped country appears once, with **Remote Fit** and **Sponsorship Fit** side by side. **Priority path** identifies the path that earned that tier. If both paths qualify for the same tier, it shows **Both**.
 
-Job Focus uses your confirmed pay minimum for each path. If a comparison needs a minimum or pay basis you haven't supplied, you can provide it for the report or leave the affected rows unresolved. The optional table appears in chat and uses the saved evidence.
+A country can land in **Must** through Sponsorship when employers sponsor for your role and local pay meets your minimum. Its Remote Fit stays visible, and a note flags missing cross-border pay if it could affect the recommendation. If a comparison needs a minimum or pay basis you haven't supplied, you can provide it for the report or leave the comparison unresolved.
 
 ## Explore the source
 

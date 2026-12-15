@@ -98,7 +98,9 @@ The final figures are role-specific estimates grounded in the cited snapshot, no
 
 ### Job Focus
 
-If Salary Calculator finishes and you already have a compatible completed Country Finder result in the same chat, choose **Show Job Focus** to get a separate table for countries shared by both runs. It compares your personal pay minimum with attainable pay and checks access on each path. For example, strong local pay with limited employer sponsorship goes under **Selective**. The same country's Remote row uses cross-border evidence from Country Finder. Choose **Skip** to end after the salary table.
+If Salary Calculator finishes and you already have a compatible completed Country Finder result in the same chat, choose **Show Job Focus** to group the shared countries by their best supported path. **Must** combines pay at your minimum or higher with good hiring access. **Selective** has good access with pay below your minimum. **Watchlist** has pay that meets your minimum with limited access. **Avoid** has both below-minimum pay and limited access.
+
+For example, local pay that meets your minimum and limited employer sponsorship can put a country on the **Watchlist** through Sponsorship. The **Priority path** column shows which path earned the placement, and **Remote Fit** remains visible beside **Sponsorship Fit**. The Remote assessment uses cross-border pay from Country Finder. Choose **Skip** to end after the salary table.
 
 ## Explore the source
 
